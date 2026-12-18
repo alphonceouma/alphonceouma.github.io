@@ -198,6 +198,7 @@
       transition: background-color 0.25s ease, color 0.25s ease;
     }
 
+    /* Top Telemetry Classification Strip */
     .telemetry-bar {
       max-width: 900px;
       margin: 0 auto 1.1rem;
@@ -263,6 +264,7 @@
       position: relative;
     }
 
+    /* Sovereign Header & Crest */
     .office-banner {
       display: flex;
       justify-content: space-between;
@@ -438,6 +440,7 @@
       border-left: 2px solid var(--gold);
     }
 
+    /* Executive Telemetry Metrics */
     .metrics-grid {
       display: grid;
       grid-template-columns: repeat(4, 1fr);
@@ -501,6 +504,7 @@
       letter-spacing: 0.06em;
     }
 
+    /* Strategic Doctrine Grid */
     .doctrine-grid {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
@@ -538,6 +542,7 @@
       line-height: 1.5;
     }
 
+    /* Aetheris Architecture Dossier */
     .tech-dossier {
       background: var(--surface-elevated);
       border: 1px solid var(--border-strong);
@@ -644,6 +649,87 @@
       vertical-align: middle;
     }
 
+    /* Press Spotlight Banner */
+    .press-spotlight {
+      background: var(--surface-elevated);
+      border: 1px solid var(--border-strong);
+      border-radius: 12px;
+      padding: 1.4rem 1.5rem;
+      margin-bottom: 1.35rem;
+    }
+
+    .press-kicker {
+      font-family: "JetBrains Mono", monospace;
+      font-size: 0.68rem;
+      text-transform: uppercase;
+      letter-spacing: 0.09em;
+      color: var(--gold);
+      margin-bottom: 0.4rem;
+      display: block;
+    }
+
+    .press-headline {
+      font-family: "Newsreader", Georgia, serif;
+      font-size: 1.28rem;
+      font-weight: 700;
+      color: var(--text-primary);
+      margin-bottom: 0.5rem;
+      line-height: 1.3;
+    }
+
+    /* Certificate Showcase */
+    .cert-showcase {
+      border: 1px solid var(--gold-border);
+      border-radius: 12px;
+      overflow: hidden;
+      background: var(--surface-elevated);
+      margin-top: 1.25rem;
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    .cert-showcase:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.25);
+    }
+
+    .cert-showcase a {
+      text-decoration: none;
+      color: inherit;
+      display: block;
+    }
+
+    .cert-showcase img {
+      width: 100%;
+      max-height: 360px;
+      object-fit: contain;
+      background: #ffffff;
+      padding: 1.25rem;
+      display: block;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .cert-meta {
+      padding: 1rem 1.25rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.65rem;
+    }
+
+    .cert-meta strong {
+      color: var(--text-primary);
+      font-size: 0.94rem;
+    }
+
+    .cert-meta span {
+      font-family: "JetBrains Mono", monospace;
+      font-size: 0.78rem;
+      color: var(--gold);
+      font-weight: 600;
+    }
+
+    /* Official Publications Grid */
     .docs-grid {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
@@ -699,6 +785,94 @@
       font-size: 0.76rem;
       font-weight: 600;
       color: var(--accent-blue);
+    }
+
+    /* Fieldwork Visual Archive */
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.1rem;
+    }
+
+    figure {
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      overflow: hidden;
+      background: var(--surface-elevated);
+      transition: border-color 0.15s ease, transform 0.15s ease;
+    }
+
+    figure.linked-card:hover {
+      border-color: var(--gold);
+      transform: translateY(-2px);
+    }
+
+    figure a.card-link {
+      text-decoration: none;
+      color: inherit;
+      display: block;
+    }
+
+    figure img {
+      width: 100%;
+      height: 230px;
+      object-fit: cover;
+      display: block;
+    }
+
+    figcaption {
+      padding: 0.85rem 1rem;
+      font-size: 0.83rem;
+      color: var(--text-secondary);
+      line-height: 1.48;
+    }
+
+    figcaption .caption-cta {
+      font-family: "JetBrains Mono", monospace;
+      display: inline-block;
+      margin-top: 0.45rem;
+      font-size: 0.74rem;
+      color: var(--gold);
+      font-weight: 600;
+    }
+
+    /* Correspondence & Channels */
+    .dispatch-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 0.9rem;
+      margin-bottom: 1.25rem;
+    }
+
+    .dispatch-card {
+      background: var(--surface-elevated);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1rem 1.15rem;
+    }
+
+    .dispatch-card span {
+      font-family: "JetBrains Mono", monospace;
+      font-size: 0.68rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--gold);
+      display: block;
+      margin-bottom: 0.25rem;
+    }
+
+    .dispatch-card strong {
+      font-size: 0.92rem;
+      color: var(--text-primary);
+      display: block;
+      margin-bottom: 0.35rem;
+    }
+
+    .dispatch-card a {
+      font-family: "JetBrains Mono", monospace;
+      font-size: 0.78rem;
+      color: var(--accent-blue);
+      text-decoration: none;
     }
 
     .links {
@@ -770,6 +944,7 @@
 </head>
 <body>
 
+  <!-- Live Operational Telemetry Strip -->
   <div class="telemetry-bar">
     <div class="telemetry-left">
       <span class="pulse-dot"></span>
@@ -781,6 +956,7 @@
   </div>
 
   <main>
+    <!-- Institutional Crest Banner -->
     <div class="office-banner">
       <div class="seal-group">
         <svg class="crest-svg" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -797,6 +973,7 @@
       <div class="dossier-id">REF: AO-KE-2026-01</div>
     </div>
 
+    <!-- Principal Identity Header -->
     <header>
       <div class="avatar-frame">
         <img
@@ -825,6 +1002,7 @@
         <strong>Alphonce Ouma</strong> is a Population Health Informatics Specialist, Systems Architect, and Entrepreneur based in Nairobi, Kenya. Operating at the convergence of clinical epidemiological surveillance, digital health infrastructure, and ultra-low-latency edge computing, he serves as Founder of <strong>Aetheris Protocol</strong> and CEO &amp; Founder of <strong>NovaQuirk</strong>, while representing Kenyan youth perspectives in international digital governance, climate, and food-security diplomacy.
       </p>
 
+      <!-- Verified Operational Impact Metrics -->
       <div class="metrics-grid">
         <div class="metric-card">
           <span class="metric-value">-20%</span>
@@ -844,6 +1022,7 @@
         </div>
       </div>
 
+      <!-- 3-Pillar Strategic Doctrine -->
       <section>
         <div class="section-header">
           <h2>I. Strategic Doctrine &amp; Operating Pillars</h2>
@@ -863,11 +1042,12 @@
           <div class="doctrine-card">
             <span class="doctrine-num">PILLAR 03 // STATECRAFT</span>
             <h3>Multilateral Policy Diplomacy</h3>
-            <p>Advancing digital governance, source-to-sea climate literacy, food security resilience, and equitable health policy across global forums.</p>
+            <p>Advancing digital governance, source-to-sea climate literacy, food security resilience, and equitable health governance across international UN forums.</p>
           </div>
         </div>
       </section>
 
+      <!-- Ventures & Deep-Tech Systems -->
       <section>
         <div class="section-header">
           <h2>II. Ventures &amp; Systems Architecture</h2>
@@ -894,17 +1074,18 @@
         </ul>
       </section>
 
+      <!-- Diplomacy, Credentials & Scheduled Engagements -->
       <section>
         <div class="section-header">
           <h2>III. Multilateral Diplomacy, Credentials &amp; Civic Milestones</h2>
-          <span class="section-code">VERIFIED RECORD</span>
+          <span class="section-code">DIPLOMATIC RECORD</span>
         </div>
         <ul>
           <li>
-            <strong>Student Delegate — 21st Annual UN Internet Governance Forum (IGF 2026, KICC Nairobi | Dec 14–18, 2026):</strong> Attended Monday-to-Friday sessions at the Kenyatta International Convention Centre contributing youth and public-interest perspectives on digital governance, connectivity, and resilient infrastructure.
+            <strong>Student Delegate — 21st Annual UN Internet Governance Forum (IGF 2026, KICC Nairobi | Dec 14–18, 2026) <span class="status-tag">COMPLETED</span>:</strong> Attended Monday-to-Friday sessions at the Kenyatta International Convention Centre contributing youth and public-interest perspectives on digital governance, connectivity, and resilient infrastructure.
           </li>
           <li>
-            <strong>Volunteer — Paper Hearts:</strong> Completed introductory onboarding catch-up to support community-focused volunteer initiatives.
+            <strong>Volunteer — Paper Hearts <span class="status-tag">ONBOARDED</span>:</strong> Completed introductory onboarding catch-up to support community-focused volunteer initiatives.
           </li>
           <li>
             <strong>Selected Volunteer — Elysium+ <span class="status-tag">ACCEPTED</span>:</strong> Selected for volunteer participation ahead of upcoming mobility project applications and onboarding (WhatsApp volunteer group onboarding due Dec 21, 2026).
@@ -915,17 +1096,48 @@
             <a href="https://mymun.com/v/3Z4T3-QHYHJ" target="_blank" rel="noopener" class="inline-link">Verify Official Credential &rarr;</a>
           </li>
           <li>
+            <strong>Head of Delegation — Republic of Kenya (UNESCO, DLMUNCS VII 2026):</strong> Authored and presented Kenya's official state position paper advancing source-to-sea ocean literacy, climate education, and resilient coastal ecosystems.
+          </li>
+          <li>
             <strong>Public Health Practicum &amp; Fieldwork Milestones (2025–2026):</strong> Completed clinical and community health placements across Mbagathi Sub-County Hospital, Kibra Health Center (with CHPs, CHAs, SHOFCO, AMREF, and CFK), and Homa Bay County Teaching and Referral Hospital (EOC), alongside academic visits to KEMRI Alupe, Kilifi Referral Hospital, and Chulaimbo Hospital.
           </li>
           <li>
             <strong>Student Governance — Kenyatta University:</strong> Serving as School Delegate for the School of Health Sciences and Applied Human Sciences.
           </li>
         </ul>
+
+        <!-- Verified Certificate Showcase (Restored) -->
+        <div class="cert-showcase">
+          <a href="https://mymun.com/v/3Z4T3-QHYHJ" target="_blank" rel="noopener">
+            <img src="fao-certificate.jpg" onerror="this.onerror=null;this.style.display='none';" alt="Global Model FAO 2026 Certificate of Participation — Alphonce Ouma" />
+            <div class="cert-meta">
+              <strong>Global Model FAO 2026 — Official Certificate of Participation (Rome, Italy)</strong>
+              <span>Verify via MyMUN &rarr;</span>
+            </div>
+          </a>
+        </div>
       </section>
 
+      <!-- Press Spotlight (Restored) -->
       <section>
         <div class="section-header">
-          <h2>IV. Official Publications &amp; Dossiers</h2>
+          <h2>IV. Press Spotlight &amp; Media Recognition</h2>
+          <span class="section-code">PUBLIC RECORD</span>
+        </div>
+        <div class="press-spotlight">
+          <span class="press-kicker">Featured News Coverage &bull; The Standard / TNX Africa</span>
+          <div class="press-headline">Kibra: Digital platform launched to help parents monitor children's health</div>
+          <p style="font-size:0.9rem; color:var(--text-secondary); margin-bottom:0.85rem;">
+            Coverage of digital maternal and child health monitoring initiatives deployed in Kibra Sub-County, Nairobi to empower parents and frontline community health promoters.
+          </p>
+          <a href="https://www.tnx.africa/county/article/2001554872/kibra-digital-platform-launched-to-help-parents-monitor-childrens-health" target="_blank" rel="noopener" class="inline-link">Read Full Article &rarr;</a>
+        </div>
+      </section>
+
+      <!-- Official Publications & Dossiers (Restored) -->
+      <section>
+        <div class="section-header">
+          <h2>V. Official Publications &amp; Dossiers</h2>
           <span class="section-code">ARCHIVES</span>
         </div>
         <div class="docs-grid">
@@ -933,7 +1145,7 @@
             <div>
               <div class="doc-tag">Curriculum Vitae</div>
               <div class="doc-title">Alphonce Ouma — Executive CV</div>
-              <p class="doc-desc">Public health informatics, disease surveillance, leadership, and technical background.</p>
+              <p class="doc-desc">Public health informatics, integrated disease surveillance, leadership, and technical background.</p>
             </div>
             <span class="doc-cta">Open PDF &rarr;</span>
           </a>
@@ -945,21 +1157,69 @@
             </div>
             <span class="doc-cta">Open PDF &rarr;</span>
           </a>
-          <a href="https://www.tnx.africa/county/article/2001554872/kibra-digital-platform-launched-to-help-parents-monitor-childrens-health" target="_blank" rel="noopener" class="doc-card">
+          <a href="https://mymun.com/v/3Z4T3-QHYHJ" target="_blank" rel="noopener" class="doc-card">
             <div>
-              <div class="doc-tag">Press Coverage</div>
-              <div class="doc-title">Kibra Maternal &amp; Child Health Coverage</div>
-              <p class="doc-desc">Regional reporting on digital child-health monitoring in Kibra.</p>
+              <div class="doc-tag">Diplomatic Credential</div>
+              <div class="doc-title">Global Model FAO 2026 Verification</div>
+              <p class="doc-desc">Direct third-party credential verification hosted on MyMUN.</p>
             </div>
-            <span class="doc-cta">Read Article &rarr;</span>
+            <span class="doc-cta">Verify Credential &rarr;</span>
           </a>
         </div>
       </section>
 
+      <!-- Fieldwork Visual Archive (Restored) -->
       <section>
         <div class="section-header">
-          <h2>V. Verified Profiles &amp; Correspondence</h2>
-          <span class="section-code">CHANNELS</span>
+          <h2>VI. Fieldwork &amp; Visual Archive</h2>
+          <span class="section-code">EVIDENCE GALLERY</span>
+        </div>
+        <div class="gallery-grid">
+          <figure class="linked-card">
+            <a href="alphonce-ouma.jpg" target="_blank" rel="noopener" class="card-link">
+              <img src="alphonce-ouma.jpg" onerror="this.onerror=null;this.src='IMG-20231226-WA0005.jpg';" alt="Alphonce Ouma Official Portrait" />
+              <figcaption>
+                <strong>Principal Portrait — Nairobi, Kenya</strong><br />
+                Official press and Entity Home portrait for Alphonce Ouma.
+                <br /><span class="caption-cta">View Full Resolution &rarr;</span>
+              </figcaption>
+            </a>
+          </figure>
+          <figure class="linked-card">
+            <a href="https://www.tnx.africa/county/article/2001554872/kibra-digital-platform-launched-to-help-parents-monitor-childrens-health" target="_blank" rel="noopener" class="card-link">
+              <img src="kibra-fieldwork.jpg" onerror="this.onerror=null;this.style.display='none';" alt="Kibra Sub-County Public Health Fieldwork" />
+              <figcaption>
+                <strong>Kibra Sub-County Health Informatics Fieldwork</strong><br />
+                Community health promotion and maternal-child digital health rollout with frontline teams.
+                <br /><span class="caption-cta">View Related Press &rarr;</span>
+              </figcaption>
+            </a>
+          </figure>
+        </div>
+      </section>
+
+      <!-- Correspondence & Channels (Restored Dispatch Grid) -->
+      <section>
+        <div class="section-header">
+          <h2>VII. Official Correspondence &amp; Verified Channels</h2>
+          <span class="section-code">DISPATCH</span>
+        </div>
+        <div class="dispatch-grid">
+          <div class="dispatch-card">
+            <span>Direct Correspondence</span>
+            <strong>Principal Inbox</strong>
+            <a href="mailto:alphonceouma183@gmail.com">alphonceouma183@gmail.com &rarr;</a>
+          </div>
+          <div class="dispatch-card">
+            <span>Professional Network</span>
+            <strong>LinkedIn Official Profile</strong>
+            <a href="https://www.linkedin.com/in/alphonceoumaofficial" target="_blank" rel="me noopener">linkedin.com/in/alphonceoumaofficial &rarr;</a>
+          </div>
+          <div class="dispatch-card">
+            <span>Commercial Venture</span>
+            <strong>NovaQuirk Storefront</strong>
+            <a href="https://6tcgxitauksdo.ok.kimi.link/" target="_blank" rel="noopener">Launch Storefront &rarr;</a>
+          </div>
         </div>
         <div class="links">
           <a href="https://x.com/Alphonce_official" target="_blank" rel="me noopener">X (Twitter)</a>
@@ -975,7 +1235,7 @@
 
   <footer>
     <span>&copy; 2026 Alphonce Ouma. Official Entity Home.</span>
-    <span>UPDATED DEC 2026 &bull; NAIROBI, KENYA</span>
+    <span>UPDATED DEC 18, 2026 &bull; NAIROBI, KENYA</span>
   </footer>
 
   <script>
