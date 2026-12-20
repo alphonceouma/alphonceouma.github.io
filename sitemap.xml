@@ -1,21 +1,53 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset
+  xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+  xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+>
+  <!-- Primary Entity Home -->
   <url>
     <loc>https://alphonceouma.github.io/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://alphonceouma.github.io/IMG-20231226-WA0005.jpg</image:loc>
+      <image:title>Alphonce Ouma — Official Portrait</image:title>
+      <image:caption>Portrait of Alphonce Ouma, Health Informatics Specialist and Student Delegate</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://alphonceouma.github.io/IMG_20260722_125658_620.jpg</image:loc>
+      <image:title>Mbagathi Sub-County Hospital Clinical Practice</image:title>
+      <image:caption>Public health immunization preparation and infection-control protocol in Nairobi</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://alphonceouma.github.io/Screenshot_20260918-084518~2.jpg</image:loc>
+      <image:title>Community Health Triage and Screening</image:title>
+      <image:caption>Blood-pressure and temperature monitoring during Nairobi fieldwork</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://alphonceouma.github.io/IMG_20260814_142101_854.jpg</image:loc>
+      <image:title>School Health and Surveillance Outreach</image:title>
+      <image:caption>Handwashing promotion and student assembly engagement</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://alphonceouma.github.io/Screenshot_20261206-155349~2.jpg</image:loc>
+      <image:title>Global Model FAO 2026 Certificate of Participation</image:title>
+      <image:caption>Certificate of Participation awarded to Alphonce Ouma, Rome, Italy (24–27 November 2026)</image:caption>
+    </image:image>
   </url>
+
+  <!-- Primary Public Documents -->
   <url>
     <loc>https://alphonceouma.github.io/Alphonce%20Ouma%20-%20Curriculum%20Vitae.pdf</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
+
   <url>
     <loc>https://alphonceouma.github.io/Kenya%20Position%20Paper%20-%20UNESCO%20(DLMUNCS%20VII%202026)%20(1).pdf</loc>
-    <lastmod>2026-12-18</lastmod>
-    <changefreq>monthly</changefreq>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>yearly</changefreq>
     <priority>0.8</priority>
   </url>
 </urlset>
